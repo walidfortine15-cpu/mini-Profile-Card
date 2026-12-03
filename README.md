@@ -31,7 +31,7 @@ The project demonstrates the use of front-end web technologies while applying Gi
 1. Clone the repository:
 
    ```bash
-   git clone <REPOSITORY_URL>
+  git clone https://github.com/walidfortine15-cpu/mini-Profile-Card.git
    ```
 
 2. Open the project folder:
